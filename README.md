@@ -307,6 +307,50 @@ tests/                deterministic, security, installer, core, and adapter test
 
 </details>
 
+## Project structure
+
+<!-- readme-monitor:start:project-structure hash=5cf0bc224eff -->
+Top-level layout of the default branch:
+
+```text
+.github/
+assets/
+docs/
+evals/
+mods/
+plugins/
+tests/
+tools/
+AGENTS.md
+CHANGELOG.md
+CITATION.cff
+CLAUDE.md
+CODE_OF_CONDUCT.md
+CODEX.md
+CONTRIBUTING.md
+GEMINI.md
+install.ps1
+install.sh
+LICENSE
+pyproject.toml
+README.md
+requirements-dev.lock
+requirements-dev.txt
+requirements.txt
+SECURITY.md
+SUPPORT.md
+THIRD_PARTY_NOTICES.md
+uninstall.ps1
+uninstall.sh
+```
+<!-- readme-monitor:end:project-structure -->
+
+## Recent changes
+
+<!-- readme-monitor:start:recent-changes hash=9c09f530fd14 -->
+No releases have been published yet. See the [commit history](https://github.com/poplislive/claude-ads/commits/main) for changes.
+<!-- readme-monitor:end:recent-changes -->
+
 ## Contributing
 
 Found a problem or have an idea? See [CONTRIBUTING.md](CONTRIBUTING.md).
